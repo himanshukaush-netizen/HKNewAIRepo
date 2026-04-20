@@ -1,0 +1,19 @@
+{
+    "name": "Rohan",
+  "email": "hk@hk.com",
+  "password": "Password@1",
+  "title": "Mr",
+  "birth_date": "10",
+  "birth_month": "10",
+  "birth_year": "2000",
+  "firstname": "Him",
+  "lastname": "Kau",
+  "company": "HCL",
+  "address1": "Galaxy",
+  "address2": "HCL",
+  "country": "India",
+  "zipcode": "250001",
+  "state": "Uttar Pradesh",
+  "city": "Noida",
+  "mobile_number": "7777333311"
+}
